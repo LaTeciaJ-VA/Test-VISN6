@@ -1,0 +1,6 @@
+---
+- hosts: all
+  tasks:
+  - name: "test task"
+    ansible.builtin.debug:
+      msg: "Hello, world Test March 2026"
